@@ -20,6 +20,17 @@ flowchart TD
 - The firmware separates measurement, state handling, telemetry and alerts.
 - The photo shows the controller board and its local status display.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| ESP32-C3 Super Mini | Acquires and presents instrument readings | Original hardware designation |
+| MAX6675 thermocouple interface | Reads temperature | Three controller-side interface signals |
+| ADS1115 ADC | Reads the pressure channel in the original design | External I2C ADC |
+| Water-level probe | Provides an instrumentation input | GPIO2 in the original firmware |
+| SH1106 OLED | Displays measurements and state | 128 by 64 pixels, I2C |
+| Buzzer and push button | Provide local notifications and input | Documented in the original source |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -43,3 +54,17 @@ flowchart TD
 ## Configuration notes
 
 - Pin source: Steam Boiler Controller v2.0 src/main.cpp, SHA-256 prefix fa7ade920c13. This table covers the instrumentation interface.
+
+## Release notes
+
+- The source is a read-only extraction of the original V2.0 sensor interfaces. It displays raw pressure-channel ADC readings from a low-voltage bench fixture. The original network and load-control modules are outside the public bench implementation.
+
+## Source files
+
+- [source/firmware/bench/platformio.ini](source/firmware/bench/platformio.ini)
+- [source/firmware/bench/src/main.cpp](source/firmware/bench/src/main.cpp)
+
+## Project images
+
+![Original controller board and local OLED display.](assets/images/controller-and-oled.webp)
+*Original controller board and local OLED display.*
