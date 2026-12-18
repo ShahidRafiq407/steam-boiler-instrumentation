@@ -2,7 +2,7 @@
 
 Embedded controller prototype that tracks temperature, pressure and water level and shows the controller state on a local display.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Steam Boiler Instrumentation Prototype guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/steam-boiler-instrumentation-prototype/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Steam Boiler Instrumentation Prototype guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/steam-boiler-controller/).
 
 ![Assembled controller board and display for the instrumentation demonstrator](assets/project.webp)
 
