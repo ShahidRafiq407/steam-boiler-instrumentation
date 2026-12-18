@@ -2,6 +2,8 @@
 
 Embedded controller prototype that tracks temperature, pressure and water level and shows the controller state on a local display.
 
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Steam Boiler Instrumentation Prototype guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/steam-boiler-instrumentation-prototype/).
+
 ![Assembled controller board and display for the instrumentation demonstrator](assets/project.webp)
 
 **Stage** · Controller prototype
@@ -68,3 +70,7 @@ flowchart TD
 
 ![Original controller board and local OLED display.](assets/images/controller-and-oled.webp)
 *Original controller board and local OLED display.*
+
+## Built by SMB Robotics
+
+This project was built and tested by [SMB Robotics](https://smbrobotic.com/), an engineering team in Pakistan. Browse more open builds in our [ESP32 project ideas we have actually built](https://smbrobotic.com/esp32-project-ideas/). Need a custom version? See our [custom robotics services](https://smbrobotic.com/custom-robotics-services/) and [custom PCB design services](https://smbrobotic.com/custom-pcb-design-services/).
